@@ -41,6 +41,5 @@ Ma ona na celu pomóc studentom w trudnych obliczeniach matematycznych (średnie
    - przypomnienia przed wydarzeniami
    - dodawanie ocen z wydarzenia
    - odliczanie czasu do wydarzenia
--
 
 Członkowie grupy: Pola Dorosz, Joanna Karasińska, Łukasz Matecki
