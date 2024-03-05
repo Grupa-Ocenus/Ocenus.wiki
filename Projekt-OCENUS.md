@@ -11,6 +11,8 @@ Ma ona na celu pomóc studentom w trudnych obliczeniach matematycznych (średnie
 - Dodawanie celi (jaką ocenę chcesz osiągnąć)
 - Własne konto (Imię, Nazwisko, kierunek studiów, rok studiów)
 - Śledzenie statystyk - porównanie lat, średnich z obu semestrów
-
+- Baza danych (wyświetlanie na innych urządzeniach - konta się synchronizują) - firebase + java
+- zakładka wydarzenia (dodawanie egzaminów/ kolokwiów, przypomnienia)
+-
 
 Członkowie grupy: Pola Dorosz, Joanna Karasińska, Łukasz Matecki
