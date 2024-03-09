@@ -28,6 +28,9 @@ Ma ona na celu pomóc studentom w trudnych obliczeniach matematycznych (średnie
    - kierunek studiów
    - rok studiów i semestr
 
+- Możliwość personalizacji:
+   - ustawienie zdjęcia profilowego
+
 - Śledzenie statystyk w tym:
    - porównanie poprzednich lat/semestrów
    - wykresy z poszczególnych przedmiotów
