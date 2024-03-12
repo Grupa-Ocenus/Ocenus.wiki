@@ -23,7 +23,7 @@ Ma ona na celu pomóc studentom w trudnych obliczeniach matematycznych (średnie
   - powiadomienia o osiągnięciu lub utraceniu celu
   - powiadomienie o osiągnięciu odpowiedniego progu stypendialnego (4.0)
 
-- Własne konto w tym:
+- Własne konto w tym: !!!
    - Imię i Nazwisko
    - kierunek studiów
    - rok studiów i semestr
